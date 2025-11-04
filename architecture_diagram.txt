@@ -1,0 +1,5 @@
+User <--> FastAPI Chat Endpoint <--> FAQRAG Controller
+                                    |---> VectorStore (Chroma)
+                                    |---> Embedding Service (OpenAI embeddings)
+                                    |---> LLM (OpenAI Chat Completions)
+

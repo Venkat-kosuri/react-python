@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/data/vectordb/
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vscode/
+.DS_Store
+Thumbs.db
+

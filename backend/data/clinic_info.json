@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Location & Directions",
+    "content": "HealthCare Plus Clinic is located at 123 Wellness Way, Suite 200. Parking is available in the attached garage; enter from Wellness Ave. The clinic is wheelchair accessible."
+  },
+  {
+    "title": "Hours of Operation",
+    "content": "Monday–Friday: 8:00 AM – 6:00 PM. Saturday: 9:00 AM – 1:00 PM. Sunday: Closed."
+  },
+  {
+    "title": "Insurance & Billing",
+    "content": "We accept Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. We accept credit cards and cash. Co-pays are collected at the time of service."
+  },
+  {
+    "title": "Cancellation Policy",
+    "content": "Please cancel at least 24 hours in advance to avoid a cancellation fee. Late cancellations or no-shows may be charged up to $50."
+  },
+  {
+    "title": "First Visit Requirements",
+    "content": "Bring a photo ID, insurance card, a list of current medications, and any relevant medical records. New patients should arrive 15 minutes early to complete paperwork."
+  }
+]
+
